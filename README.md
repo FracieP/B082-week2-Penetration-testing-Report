@@ -51,7 +51,7 @@ The activities focused on information gathering and network discovery. No exploi
 
 **Target:** `networkwalks.com`
 
-Tasks completed:
+The following tasks were completed:
 
 1. Find domain information using WHOIS
 2. Identify web technologies using WhatWeb
@@ -64,7 +64,7 @@ Tasks completed:
 
 **Target:** My own local LAN network
 
-Tasks completed:
+The following tasks were completed:
 
 1. Identify my local network configuration
 2. Identify the local subnet
@@ -413,16 +413,37 @@ Most importantly, I learned that reconnaissance and scanning should always be pe
 
 The following screenshots were collected as evidence for the completed activities.
 
-| **#** | **Evidence**            | **Module** |
-| ----- | ----------------------- | ---------- |
-| **1** | WHOIS output            | W2-PM1     |
-| **2** | WhatWeb output          | W2-PM1     |
-| **3** | Nslookup output         | W2-PM1     |
-| **4** | Curl HTTP header output | W2-PM1     |
-| **5** | Wafw00f output          | W2-PM1     |
-| **6** | DNSRecon output         | W2-PM1     |
-| **7** | Zenmap network scan     | W2-PM5     |
-| **8** | Zenmap network topology | W2-PM5     |
+### 1. WHOIS Output
+
+![WHOIS Output](WK2-screenshots/01_whois.png)
+
+### 2. WhatWeb Output
+
+![WhatWeb Output](WK2-screenshots/02_whatweb.png)
+
+### 3. Nslookup Output
+
+![Nslookup Output](WK2-screenshots/03_nslookup.png)
+
+### 4. Curl HTTP Header Output
+
+![Curl Output](WK2-screenshots/04_curl.png)
+
+### 5. Wafw00f Output
+
+![Wafw00f Output](WK2-screenshots/05_wafw00f.png)
+
+### 6. DNSRecon Output
+
+![DNSRecon Output](WK2-screenshots/06_dnsrecon.png)
+
+### 7. Zenmap Network Scan
+
+![Zenmap Scan](WK2-screenshots/07_zenmap_scan(1).png)
+
+### 8. Zenmap Network Topology
+
+![Zenmap Topology](WK2-screenshots/08_zenmap_topology(1).png)
 
 ---
 
