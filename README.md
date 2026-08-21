@@ -383,11 +383,9 @@ I already had experience using **WHOIS and Curl**, so these two tools were more 
 
 I learned that each tool provides a different piece of information. WHOIS provides domain information, WhatWeb identifies web technologies, Nslookup provides DNS resolution, Curl shows HTTP headers, Wafw00f checks for a WAF, and DNSRecon provides additional DNS information.
 
-The Zenmap activity also helped me practice network discovery. I learned how to identify my local subnet, discover active hosts, review network information, and create a network topology.
+The Zenmap activity also helped me practice network discovery. I learned how to discover active hosts, review network information, and create a network topology.
 
 One important thing I learned is that finding information does not automatically mean that a vulnerability exists. For example, identifying a technology or a WAF is only an observation. More testing would be needed before calling something a vulnerability.
-
-I also learned that cybersecurity reports should be careful about what information they publish. Since this project will be placed on a public GitHub repository, I should avoid exposing unnecessary IP addresses, MAC addresses, contact information, or detailed infrastructure information.
 
 Overall, the project helped me connect the tools I already knew with new tools and understand how they can be used together during the reconnaissance and network discovery phases.
 
