@@ -447,4 +447,13 @@ The following screenshots were collected as evidence for the completed activitie
 
 ---
 
+# 13. Mentor
+Waqas Karim (CCIE)
+
+This laboratory was completed under the technical guidance of Waqas Karim, providing an opportunity to reinforce existing cybersecurity knowledge through practical environment setup and hands-on networking configuration.
+
+Thank you for the guidance and for providing a practical environment to strengthen my cybersecurity skills.
+
+---
+
 **End of Report**
